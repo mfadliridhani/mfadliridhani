@@ -28,6 +28,6 @@
 
 <p align="left">
     <a href="https://byteq.id/"><img alt="Website" src="https://img.shields.io/badge/Website-byteq.id-0A66C2" /></a>
-    <a href="https://hadiva.id/"><img alt="Website" src="https://img.shields.io/badge/Website-hadiva.id-0A66C2" /></a>
+    <a href="https://hadiva.id/"><img alt="Website" src="https://img.shields.io/badge/Website-hadiva.id-DCC7A8" /></a>
     <a href="https://mfadliridhani.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-mfadliridhani.github.io-181717" /></a>
 </p>
