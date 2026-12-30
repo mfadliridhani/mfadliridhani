@@ -4,7 +4,7 @@
 
 - 🎓 Master's Student of Computer Science at [Brawijaya University](https://ub.ac.id/)
 - 🏛️ Lecturer at [Politeknik Hasnur](http://polihasnur.ac.id/)
-- 🚀 Software Engineer at [byteq.id](https://byteq.id/)
+- 🚀 Software Engineer at [byteq.id](https://byteq.id/) & [hadiva.id](https://hadiva.id/)
 
 <h3 align="left">Tech Stack</h3>
 
